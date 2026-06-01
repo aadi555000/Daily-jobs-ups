@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UPS Jobs Career Guide - CPL (US)</title>
+  <meta name="description" content="Explore flexible UPS jobs, warehouse careers, delivery positions, and remote work guides with a polished, conversion-focused landing page." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root{
+      --bg1:#040814;
+      --bg2:#081427;
+      --bg3:#0b1f38;
+      --accent:#7c3aed;
+      --accent2:#38bdf8;
+    }
+    html { scroll-behavior: smooth; }
+    body{
+      background:
+        radial-gradient(circle at top left, rgba(56,189,248,.16), transparent 28%),
+        radial-gradient(circle at 80% 10%, rgba(124,58,237,.22), transparent 24%),
+        linear-gradient(180deg, var(--bg1) 0%, var(--bg2) 46%, #050a13 100%);
+      color:#e5eefb;
+    }
+    .glass{
+      background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.06));
+      border: 1px solid rgba(255,255,255,.14);
+      box-shadow: 0 20px 80px rgba(0,0,0,.35);
+      backdrop-filter: blur(18px);
+    }
+    .glow{
+      box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 18px 60px rgba(59,130,246,.22);
+    }
+    .text-shine{
+      background: linear-gradient(90deg, #fff, #9be7ff 35%, #c4b5fd 70%, #fff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .grid-noise{
+      background-image:
+        linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+      background-size: 32px 32px;
+      mask-image: linear-gradient(180deg, rgba(0,0,0,.55), transparent 92%);
+      pointer-events:none;
+    }
+    .btn-grad{
+      background: linear-gradient(135deg, #38bdf8, #6366f1 45%, #8b5cf6);
+      box-shadow: 0 14px 40px rgba(99,102,241,.35);
+    }
+    .btn-grad:hover{ transform: translateY(-1px); filter: brightness(1.05); }
+    .btn-ghost{
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.12);
+    }
+    .reveal{
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal.visible{
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .step-line::before{
+      content:'';
+      position:absolute;
+      left: 1.1rem;
+      top: 2.7rem;
+      bottom: -1.3rem;
+      width: 1px;
+      background: linear-gradient(180deg, rgba(56,189,248,.6), rgba(124,58,237,.2));
+    }
+    .step-line:last-child::before{ display:none; }
+    .soft-border{
+      border: 1px solid rgba(255,255,255,.1);
+    }
+  </style>
+</head>
+<body class="min-h-screen selection:bg-sky-300 selection:text-slate-900">
+  <div class="fixed inset-0 grid-noise opacity-40"></div>
+
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/50 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-3">
+        <div class="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-400 to-violet-500 shadow-lg shadow-violet-500/20">
+          <i data-lucide="package" class="h-5 w-5 text-white"></i>
+        </div>
+        <div>
+          <p class="text-lg font-extrabold tracking-[0.35em] text-white">UPS JOBS</p>
+          <p class="text-[11px] uppercase tracking-[0.28em] text-slate-400">Career Guide</p>
+        </div>
+      </div>
+
+      <nav class="hidden items-center gap-8 text-sm font-medium text-slate-300 md:flex">
+        <a href="#features" class="transition hover:text-white">Features</a>
+        <a href="#how-it-works" class="transition hover:text-white">How It Works</a>
+        <a href="#benefits" class="transition hover:text-white">Benefits</a>
+        <a href="#testimonials" class="transition hover:text-white">Reviews</a>
+      </nav>
+
+      <div class="hidden md:block">
+        <a href="https://www.af9m8trk.com/9V911H2D/52511ZPF/" class="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white btn-ghost transition hover:bg-white/10">
+          <i data-lucide="log-in" class="h-4 w-4"></i>
+          Login / Register
+        </a>
+      </div>
+
+      <button id="menuBtn" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white md:hidden" aria-label="Open menu">
+        <i data-lucide="menu" class="h-5 w-5"></i>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-white/10 bg-slate-950/80 px-4 py-4 backdrop-blur-xl md:hidden">
+      <div class="flex flex-col gap-3 text-sm text-slate-300">
+        <a href="#features" class="rounded-xl px-3 py-2 hover:bg-white/5 hover:text-white">Features</a>
+        <a href="#how-it-works" class="rounded-xl px-3 py-2 hover:bg-white/5 hover:text-white">How It Works</a>
+        <a href="#benefits" class="rounded-xl px-3 py-2 hover:bg-white/5 hover:text-white">Benefits</a>
+        <a href="#testimonials" class="rounded-xl px-3 py-2 hover:bg-white/5 hover:text-white">Reviews</a>
+        <a href="#cta" class="rounded-xl px-3 py-2 hover:bg-white/5 hover:text-white">Login / Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative overflow-hidden">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-24">
+        <div class="reveal relative z-10">
+          <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-sky-400/20 bg-sky-400/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-sky-200">
+            <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+            Trusted Career Guide for US Applicants
+          </div>
+          <h1 class="max-w-xl text-4xl font-black leading-tight text-white sm:text-5xl lg:text-6xl">
+            Start Your Career Journey with <span class="text-shine">UPS Jobs</span>
+          </h1>
+          <p class="mt-6 max-w-xl text-lg leading-8 text-slate-300">
+            Explore flexible job opportunities, warehouse careers, delivery positions, and remote work guides.
+          </p>
+
+          <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+            <a href="https://www.af9m8trk.com/9V911H2D/52511ZPF/" class="inline-flex items-center justify-center gap-2 rounded-full px-7 py-4 text-base font-bold text-white btn-grad transition duration-300">
+              Apply Now
+              <i data-lucide="arrow-right" class="h-5 w-5"></i>
+            </a>
+            <a href="#features" class="inline-flex items-center justify-center gap-2 rounded-full px-7 py-4 text-base font-semibold text-white btn-ghost transition hover:bg-white/10">
+              Learn More
+              <i data-lucide="sparkles" class="h-5 w-5 text-sky-300"></i>
+            </a>
+          </div>
+
+          <div class="mt-10 grid max-w-2xl grid-cols-2 gap-4 sm:grid-cols-4">
+            <div class="glass rounded-2xl p-4">
+              <p class="text-2xl font-extrabold text-white">50K+</p>
+              <p class="mt-1 text-xs uppercase tracking-[0.2em] text-slate-400">Applications</p>
+            </div>
+            <div class="glass rounded-2xl p-4">
+              <p class="text-2xl font-extrabold text-white">Fast</p>
+              <p class="mt-1 text-xs uppercase tracking-[0.2em] text-slate-400">Registration</p>
+            </div>
+            <div class="glass rounded-2xl p-4">
+              <p class="text-2xl font-extrabold text-white">Mobile</p>
+              <p class="mt-1 text-xs uppercase tracking-[0.2em] text-slate-400">Friendly</p>
+            </div>
+            <div class="glass rounded-2xl p-4">
+              <p class="text-2xl font-extrabold text-white">Trusted</p>
+              <p class="mt-1 text-xs uppercase tracking-[0.2em] text-slate-400">Platform</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal relative">
+          <div class="absolute-left-8 top-10 h-24 w-24 rounded-full bg-sky-500/20 blur-3xl"></div>
+          <div class="absolute-right-6 bottom-10 h-28 w-28 rounded-full bg-violet-500/20 blur-3xl"></div>
+
+          <div class="glass relative overflow-hidden rounded-[2rem] p-4 sm:p-5">
+            <img data-ai="generate" data-slot="hero" data-prompt="Modern professional career guidance scene with logistics and delivery job themes, dark blue and black cinematic lighting, polished glassmorphism interface feel, no text overlay" data-ar="4:3" src="https://cdn.landing-page.io/ai-landingpage/html-generate/6504a0a6-8da8-40a0-abeb-8845b7f4565a/images/hero-b9acb77bf7384760bfb5df0f665068ab.png" alt="Career guide visual" class="h-full w-full rounded-[1.5rem] object-cover" />
+            <div class="absolute inset-x-4 bottom-4 sm:inset-x-5">
+              <div class="glass rounded-2xl p-4 sm:p-5">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="text-sm font-semibold text-white">Explore job pathways</p>
+                    <p class="text-xs text-slate-300">Warehouse, delivery, and flexible opportunities</p>
+                  </div>
+                  <div class="rounded-full bg-emerald-400/15 px-3 py-1 text-xs font-bold text-emerald-300">Live</div>
+                </div>
+                <div class="mt-4 h-2 overflow-hidden rounded-full bg-white/10">
+                  <div class="h-full w-[78%] rounded-full bg-gradient-to-r from-sky-400 via-indigo-400 to-violet-500"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-sky-300">Features</p>
+            <h2 class="mt-3 text-3xl font-black text-white sm:text-4xl">Built to convert interest into action</h2>
+          </div>
+          <p class="max-w-2xl text-slate-300">A clean, trustworthy presentation designed to help users quickly understand the offer and move forward with confidence.</p>
+        </div>
+
+        <div class="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+          <div class="reveal glass rounded-3xl p-6 soft-border">
+            <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-400/15 text-sky-300"><i data-lucide="user-check" class="h-6 w-6"></i></div>
+            <h3 class="text-xl font-bold text-white">Beginner Friendly</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-300">Simple entry paths and easy-to-follow guidance for first-time applicants.</p>
+          </div>
+          <div class="reveal glass rounded-3xl p-6 soft-border">
+            <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-violet-400/15 text-violet-300"><i data-lucide="layers-3" class="h-6 w-6"></i></div>
+            <h3 class="text-xl font-bold text-white">Flexible Work Opportunities</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-300">Discover positions that fit a variety of schedules and professional goals.</p>
+          </div>
+          <div class="reveal glass rounded-3xl p-6 soft-border">
+            <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-400/15 text-emerald-300"><i data-lucide="wallet" class="h-6 w-6"></i></div>
+            <h3 class="text-xl font-bold text-white">Weekly Pay Information</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-300">Highlighting compensation details users care about before they apply.</p>
+          </div>
+          <div class="reveal glass rounded-3xl p-6 soft-border">
+            <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-400/15 text-amber-300"><i data-lucide="monitor-smartphone" class="h-6 w-6"></i></div>
+            <h3 class="text-xl font-bold text-white">Remote & Part-Time Options</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-300">Modern job pathways with flexibility for busy lifestyles and side income.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal mb-10">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-sky-300">How It Works</p>
+          <h2 class="mt-3 text-3xl font-black text-white sm:text-4xl">Three simple steps to get started</h2>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-3">
+          <div class="reveal glass step-line relative rounded-3xl p-6">
+            <div class="flex items-start gap-4">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-sky-400 text-slate-950 font-black">1</div>
+              <div>
+                <h3 class="text-xl font-bold text-white">Fill Simple Form</h3>
+                <p class="mt-2 text-sm leading-7 text-slate-300">Quickly share the basics to begin the process without friction.</p>
+              </div>
+            </div>
+          </div>
+          <div class="reveal glass step-line relative rounded-3xl p-6">
+            <div class="flex items-start gap-4">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-violet-400 text-white font-black">2</div>
+              <div>
+                <h3 class="text-xl font-bold text-white">Get Career Guide</h3>
+                <p class="mt-2 text-sm leading-7 text-slate-300">Receive a focused guide to help users understand available opportunities.</p>
+              </div>
+            </div>
+          </div>
+          <div class="reveal glass step-line relative rounded-3xl p-6">
+            <div class="flex items-start gap-4">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-emerald-400 text-slate-950 font-black">3</div>
+              <div>
+                <h3 class="text-xl font-bold text-white">Explore Job Opportunities</h3>
+                <p class="mt-2 text-sm leading-7 text-slate-300">Move toward relevant job paths and next-step career exploration.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits" class="px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+          <div class="reveal glass rounded-[2rem] p-7 sm:p-10">
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-sky-300">Benefits</p>
+            <h2 class="mt-3 text-3xl font-black text-white sm:text-4xl">A practical offer that speaks to real job seekers</h2>
+            <div class="mt-8 grid gap-4 sm:grid-cols-2">
+              <div class="rounded-2xl bg-white/5 p-5 soft-border">
+                <div class="flex items-center gap-3">
+                  <i data-lucide="trending-up" class="h-5 w-5 text-sky-300"></i>
+                  <h3 class="font-bold text-white">Career Growth</h3>
+                </div>
+                <p class="mt-3 text-sm leading-7 text-slate-300">Support for users looking to advance and build a stronger future.</p>
+              </div>
+              <div class="rounded-2xl bg-white/5 p-5 soft-border">
+                <div class="flex items-center gap-3">
+                  <i data-lucide="dollar-sign" class="h-5 w-5 text-emerald-300"></i>
+                  <h3 class="font-bold text-white">Competitive Pay</h3>
+                </div>
+                <p class="mt-3 text-sm leading-7 text-slate-300">Position the offer around compelling compensation and value.</p>
+              </div>
+              <div class="rounded-2xl bg-white/5 p-5 soft-border">
+                <div class="flex items-center gap-3">
+                  <i data-lucide="calendar-range" class="h-5 w-5 text-violet-300"></i>
+                  <h3 class="font-bold text-white">Flexible Schedule</h3>
+                </div>
+                <p class="mt-3 text-sm leading-7 text-slate-300">A schedule-friendly experience for a broad range of applicants.</p>
+              </div>
+              <div class="rounded-2xl bg-white/5 p-5 soft-border">
+                <div class="flex items-center gap-3">
+                  <i data-lucide="map-pinned" class="h-5 w-5 text-amber-300"></i>
+                  <h3 class="font-bold text-white">Nationwide Opportunities</h3>
+                </div>
+                <p class="mt-3 text-sm leading-7 text-slate-300">Great for users searching across multiple locations in the US.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal grid gap-5">
+            <div class="glass rounded-[2rem] p-6">
+              <div class="flex items-center justify-between">
+                <div>
+                  <p class="text-sm font-semibold text-slate-300">Offer Snapshot</p>
+                  <h3 class="mt-1 text-2xl font-black text-white">Fast, mobile-first path</h3>
+                </div>
+                <div class="rounded-2xl bg-sky-400/15 p-3 text-sky-300"><i data-lucide="smartphone" class="h-6 w-6"></i></div>
+              </div>
+              <p class="mt-4 text-sm leading-7 text-slate-300">Designed to load beautifully on phones, tablets, and desktops with clear calls to action and minimal distraction.</p>
+            </div>
+
+            <div class="glass rounded-[2rem] p-6">
+              <img data-ai="generate" data-slot="benefits" data-prompt="Elegant dark blue logistics and career growth concept with subtle motion, metallic highlights, modern corporate atmosphere, no text overlay" data-ar="16:9" src="https://cdn.landing-page.io/ai-landingpage/html-generate/6504a0a6-8da8-40a0-abeb-8845b7f4565a/images/benefits-064b9791cbd54bf89f13cbff97918c69.png" alt="Career growth visual" class="h-52 w-full rounded-3xl object-cover" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+          <div class="reveal glass rounded-3xl p-6 text-center">
+            <div class="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/5 text-sky-300"><i data-lucide="badge-check" class="h-7 w-7"></i></div>
+            <p class="text-3xl font-black text-white">50K+</p>
+            <p class="mt-2 text-sm uppercase tracking-[0.25em] text-slate-400">Applications</p>
+          </div>
+          <div class="reveal glass rounded-3xl p-6 text-center">
+            <div class="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/5 text-violet-300"><i data-lucide="shield-check" class="h-7 w-7"></i></div>
+            <p class="text-3xl font-black text-white">Trusted</p>
+            <p class="mt-2 text-sm uppercase tracking-[0.25em] text-slate-400">Career Platform</p>
+          </div>
+          <div class="reveal glass rounded-3xl p-6 text-center">
+            <div class="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/5 text-emerald-300"><i data-lucide="bolt" class="h-7 w-7"></i></div>
+            <p class="text-3xl font-black text-white">Fast</p>
+            <p class="mt-2 text-sm uppercase tracking-[0.25em] text-slate-400">Registration</p>
+          </div>
+          <div class="reveal glass rounded-3xl p-6 text-center">
+            <div class="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/5 text-amber-300"><i data-lucide="smartphone" class="h-7 w-7"></i></div>
+            <p class="text-3xl font-black text-white">Mobile</p>
+            <p class="mt-2 text-sm uppercase tracking-[0.25em] text-slate-400">Friendly</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal mb-10">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-sky-300">Testimonials</p>
+          <h2 class="mt-3 text-3xl font-black text-white sm:text-4xl">Professional reviews from motivated users</h2>
+        </div>
+
+        <div class="grid gap-5 lg:grid-cols-3">
+          <div class="reveal glass rounded-3xl p-7">
+            <div class="flex items-center gap-1 text-amber-300">
+              <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
+            </div>
+            <p class="mt-4 text-sm leading-7 text-slate-300">“The landing page makes the opportunity feel clear and trustworthy. I was able to understand the next step immediately.”</p>
+            <div class="mt-6 flex items-center gap-3">
+              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-sky-400/15 text-sky-300 font-bold">JM</div>
+              <div>
+                <p class="font-semibold text-white">Jordan M.</p>
+                <p class="text-xs text-slate-400">Operations Associate</p>
+              </div>
+            </div>
+          </div>
+          <div class="reveal glass rounded-3xl p-7">
+            <div class="flex items-center gap-1 text-amber-300">
+              <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
+            </div>
+            <p class="mt-4 text-sm leading-7 text-slate-300">“I liked how fast everything felt. The benefits and steps were easy to scan, which made me more confident to register.”</p>
+            <div class="mt-6 flex items-center gap-3">
+              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-violet-400/15 text-violet-300 font-bold">AR</div>
+              <div>
+                <p class="font-semibold text-white">Alyssa R.</p>
+                <p class="text-xs text-slate-400">Job Seeker</p>
+              </div>
+            </div>
+          </div>
+          <div class="reveal glass rounded-3xl p-7">
+            <div class="flex items-center gap-1 text-amber-300">
+              <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
+            </div>
+            <p class="mt-4 text-sm leading-7 text-slate-300">“The mobile layout is excellent. It feels polished, professional, and designed to help people take action quickly.”</p>
+            <div class="mt-6 flex items-center gap-3">
+              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-emerald-400/15 text-emerald-300 font-bold">TS</div>
+              <div>
+                <p class="font-semibold text-white">Trevor S.</p>
+                <p class="text-xs text-slate-400">Part-Time Applicant</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal glass relative overflow-hidden rounded-[2rem] px-6 py-10 text-center sm:px-10 sm:py-16">
+          <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(56,189,248,.16),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(124,58,237,.16),transparent_30%)]"></div>
+          <div class="relative">
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-sky-300">Final CTA</p>
+            <h2 class="mt-4 text-3xl font-black text-white sm:text-5xl">Build Your Future with UPS Career Opportunities</h2>
+            <p class="mx-auto mt-5 max-w-2xl text-slate-300">Take the next step toward flexible work, career growth, and a streamlined application experience.</p>
+            <div class="mt-8">
+              <a href="https://www.af9m8trk.com/9V911H2D/52511ZPF/" class="inline-flex items-center justify-center gap-2 rounded-full px-8 py-4 text-base font-bold text-white btn-grad transition duration-300">
+                Get Started Today
+                <i data-lucide="arrow-up-right" class="h-5 w-5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 px-4 py-10 sm:px-6 lg:px-8">
+    <div class="mx-auto flex max-w-7xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
+      <div>
+        <p class="text-lg font-black tracking-[0.25em] text-white">UPS JOBS</p>
+        <p class="mt-2 text-sm text-slate-400">© 2026 UPS Jobs Career Guide. All rights reserved.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-slate-300">
+        <a href="#" class="transition hover:text-white">Privacy Policy</a>
+        <a href="#" class="transition hover:text-white">Terms &amp; Conditions</a>
+        <a href="#" class="transition hover:text-white">Contact Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    document.querySelectorAll('#mobileMenu a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    lucide.createIcons();
+  </script>
+<script>
+window.__AILP_FORM_CAPTURE__ = {
+  endpointBase: "https://api.landing-page.io/api/mail-setting/form-events",
+  projectId: "6504a0a6-8da8-40a0-abeb-8845b7f4565a",
+  conversationId: "conv_a64127fa1f2a445b9bf0857f964a7e17",
+  captureVersion: "2026-05-21-normalized-dedupe-v8"
+};
+</script>
+<script>
+(function () {
+  if (window.__AILP_FORM_CAPTURE_BOUND__) return;
+  window.__AILP_FORM_CAPTURE_BOUND__ = true;
+  var config = window.__AILP_FORM_CAPTURE__ || {};
+  var projectId = config.projectId || "";
+  var endpointBase = config.endpointBase || "https://api.landing-page.io/api/mail-setting/form-events";
+  var endpoint = endpointBase.replace(/\/$/, "") + "/" + encodeURIComponent(projectId || "unknown-project");
+  var lastReportedForm = null;
+  var lastReportedAt = 0;
+  var lastSubmitKey = "";
+  var formEventsDedupe = window.__AILP_FORM_EVENTS_DEDUPE__ || {};
+  window.__AILP_FORM_EVENTS_DEDUPE__ = formEventsDedupe;
+
+  function isFormEventsUrl(url) {
+    return String(url || "").indexOf("/api/mail-setting/form-events/") !== -1;
+  }
+
+  function requestBodyFromFetchArgs(args) {
+    if (args.length > 1 && args[1] && Object.prototype.hasOwnProperty.call(args[1], "body")) {
+      return args[1].body || "";
+    }
+    var input = args[0];
+    return input && input.body ? input.body : "";
+  }
+
+  function stableStringify(value) {
+    if (value === null || typeof value !== "object") return JSON.stringify(value);
+    if (Array.isArray(value)) {
+      return "[" + value.map(stableStringify).join(",") + "]";
+    }
+    return "{" + Object.keys(value).sort().map(function (key) {
+      return JSON.stringify(key) + ":" + stableStringify(value[key]);
+    }).join(",") + "}";
+  }
+
+  function normalizedFormEventsRequestKey(url, body) {
+    var raw = String(body || "");
+    try {
+      var parsed = JSON.parse(raw);
+      return [
+        String(url || ""),
+        String(parsed.project_id || projectId || ""),
+        stableStringify(parsed.fields || {})
+      ].join("|");
+    } catch (err) {
+      return String(url || "") + "|" + raw;
+    }
+  }
+
+  function isDuplicateFormEventsRequest(key) {
+    var now = Date.now();
+    var previous = formEventsDedupe[key] || 0;
+    formEventsDedupe[key] = now;
+    return previous && now - previous < 3000;
+  }
+
+  if (typeof fetch === "function" && !window.__AILP_FORM_EVENTS_FETCH_PATCHED__) {
+    window.__AILP_FORM_EVENTS_FETCH_PATCHED__ = true;
+    var nativeFetch = fetch.bind(window);
+    window.fetch = function () {
+      var args = Array.prototype.slice.call(arguments);
+      var input = args[0];
+      var url = typeof input === "string" ? input : (input && input.url) || "";
+      if (isFormEventsUrl(url)) {
+        var body = requestBodyFromFetchArgs(args);
+        var key = normalizedFormEventsRequestKey(url, body);
+        if (isDuplicateFormEventsRequest(key)) {
+          var responseBody = JSON.stringify({
+            code: 200,
+            message: "duplicate form event skipped",
+            data: { deduped: true }
+          });
+          if (typeof Response === "function") {
+            return Promise.resolve(new Response(responseBody, {
+              status: 200,
+              headers: { "Content-Type": "application/json" }
+            }));
+          }
+          return Promise.resolve({
+            ok: true,
+            status: 200,
+            text: function () { return Promise.resolve(responseBody); },
+            json: function () { return Promise.resolve(JSON.parse(responseBody)); }
+          });
+        }
+      }
+      return nativeFetch.apply(window, args);
+    };
+  }
+
+  function fieldForKey(form, key) {
+    if (!form || !form.elements) return null;
+    var field = form.elements[key];
+    if (!field) return null;
+    if (field.length && !field.type) return field[0] || null;
+    return field;
+  }
+
+  function put(data, key, value) {
+    if (Object.prototype.hasOwnProperty.call(data, key)) {
+      if (!Array.isArray(data[key])) data[key] = [data[key]];
+      data[key].push(value);
+    } else {
+      data[key] = value;
+    }
+  }
+
+  function collectFields(form) {
+    var data = {};
+    if (!form) return data;
+    var fd = new FormData(form);
+    fd.forEach(function (value, key) {
+      var field = fieldForKey(form, key);
+      var type = field ? String(field.type || "").toLowerCase() : "";
+      var lowerKey = String(key || "").toLowerCase();
+      if (type === "password" || lowerKey.indexOf("captcha") !== -1) {
+        put(data, key, "[redacted]");
+        return;
+      }
+      if (value instanceof File) {
+        put(data, key, value.name ? "[file:" + value.name + "]" : "");
+        return;
+      }
+      put(data, key, value);
+    });
+    return data;
+  }
+
+  function collectButtonContext(button) {
+    var data = {};
+    if (!button) return data;
+    var text = String(button.innerText || button.value || button.getAttribute("aria-label") || button.getAttribute("title") || "").trim();
+    if (text) data.button_text = text;
+    var href = button.getAttribute && button.getAttribute("href");
+    if (href) data.button_href = href;
+    var target = button.getAttribute && (button.getAttribute("data-target") || button.getAttribute("aria-controls"));
+    if (target) data.button_target = target;
+    return data;
+  }
+
+  function emitResult(status, detail) {
+    try {
+      window.dispatchEvent(new CustomEvent("ailp:form-capture", {
+        detail: Object.assign({ status: status }, detail || {})
+      }));
+    } catch (err) {}
+  }
+
+  function sendWithBeacon(body) {
+    if (!navigator.sendBeacon) return false;
+    return navigator.sendBeacon(endpoint, new Blob([body], { type: "application/json" }));
+  }
+
+  function send(payload) {
+    var body = JSON.stringify(payload);
+    if (typeof fetch !== "function") {
+      var queued = sendWithBeacon(body);
+      emitResult(queued ? "queued" : "failed", { payload: payload });
+      return;
+    }
+    fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: body
+    }).then(function (response) {
+      return response.text().then(function (text) {
+        var data = null;
+        if (text) {
+          try { data = JSON.parse(text); } catch (err) { data = text; }
+        }
+        emitResult(response.ok ? "success" : "error", {
+          ok: response.ok,
+          statusCode: response.status,
+          response: data,
+          payload: payload
+        });
+      });
+    }).catch(function (error) {
+      var queued = sendWithBeacon(body);
+      emitResult(queued ? "queued" : "failed", {
+        error: error ? String(error.message || error) : "",
+        payload: payload
+      });
+    });
+  }
+
+  function payloadKey(form, payload) {
+    var fields = payload && payload.fields ? payload.fields : {};
+    return [
+      payload.project_id || "",
+      form ? form.id || "" : "",
+      stableStringify(fields)
+    ].join("|");
+  }
+
+  function hasRealFormAction(form) {
+    if (!form) return false;
+    var raw = String(form.getAttribute("action") || "").trim();
+    if (!raw || raw === "#") return false;
+    try {
+      var actionUrl = new URL(raw, location.href);
+      return actionUrl.href !== location.href && actionUrl.hash !== "#";
+    } catch (err) {
+      return false;
+    }
+  }
+
+  function report(form, eventType, button) {
+    if (!form && !button) return;
+    var payload = {
+      project_id: config.projectId || "",
+      conversation_id: config.conversationId || "",
+      event_type: eventType || "form_submit",
+      page_url: location.href,
+      form_id: form ? form.id || "" : "",
+      form_name: form ? form.getAttribute("name") || "" : "",
+      button_text: button ? String(button.innerText || button.value || "").trim() : "",
+      fields: form ? collectFields(form) : collectButtonContext(button)
+    };
+    var key = payloadKey(form, payload);
+    if (key === lastSubmitKey && Date.now() - lastReportedAt < 3000) return;
+    lastSubmitKey = key;
+    lastReportedForm = form;
+    lastReportedAt = Date.now();
+    send(payload);
+  }
+
+  document.addEventListener("submit", function (e) {
+    if (!hasRealFormAction(e.target)) e.preventDefault();
+    if (e.target === lastReportedForm && Date.now() - lastReportedAt < 1500) return;
+    report(e.target, "form_submit", null);
+  }, true);
+
+  document.addEventListener("click", function (e) {
+    var target = e.target;
+    var button = target && target.closest ? target.closest('button, input[type="submit"], input[type="button"], [role="button"]') : null;
+    if (!button) return;
+    var form = button.form || (button.closest ? button.closest("form") : null);
+    if (form && !hasRealFormAction(form)) e.preventDefault();
+    report(form, "form_button_click", button);
+  }, true);
+})();
+</script>
+</body>
+</html>
